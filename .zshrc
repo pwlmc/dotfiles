@@ -30,6 +30,7 @@ alias tt='t -L 2'
 alias ttt='t -L 3'
 alias e='emacs'
 alias c='code'
+alias ai='omp "use caveman and asd-ste100"'
 
 # Docker
 alias dps='docker ps --format "table {{.Names}}\t{{.Label \"devcontainer.local_folder\"}}\t{{.Ports}}\t{{.Status}}"'
